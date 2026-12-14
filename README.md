@@ -48,3 +48,7 @@ The DWT separates a signal into approximation and detail coefficients at multipl
 
 ## Limitations
 This is an educational research example, not investment advice. Results depend on data source, ticker and date range; backtests do not establish future performance. Review assumptions and compare against simple baselines before drawing conclusions.
+
+
+## Continuous integration
+The GitHub Actions test workflow runs the unit test suite on pushes and pull requests to `main`.
